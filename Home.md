@@ -2,6 +2,8 @@ Welcome to the push_swap wiki!
 
 EN :
 
+Subject is in the code session
+
 This subject is about coding a sorting algorithm with a limit set of instructions. It introduces the concept of complexity in algorithmics.
 
 My algorithm is divided in 2 parts. 
@@ -17,6 +19,8 @@ Apply low level case
 keep splitting median groups if needed 
 
 FR : 
+
+Le sujet est dans l'onglet code du repo
 
 Le sujet demande le codage d'un algorithme de tri avec un ensemble limité d'instructions. Il introduit le concept de complexité en algorithmique.
 
