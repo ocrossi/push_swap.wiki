@@ -1,8 +1,10 @@
-Welcome to the push_swap wiki!
+# Welcome to my push_swap's wiki!
 
-EN :
+## EN :
 
-Subject is in the code session
+Subject is in the code session. 
+
+Compiling and executing the code is explained in the readme file
 
 This subject is about coding a sorting algorithm with a limit set of instructions. It introduces the concept of complexity in algorithmics.
 
@@ -18,9 +20,11 @@ Apply low level case
 
 keep splitting median groups if needed 
 
-FR : 
+## FR : 
 
 Le sujet est dans l'onglet code du repo
+
+La compilation et l'execution du code est expliquée dans le readme 
 
 Le sujet demande le codage d'un algorithme de tri avec un ensemble limité d'instructions. Il introduit le concept de complexité en algorithmique.
 
